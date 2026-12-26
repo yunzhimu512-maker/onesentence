@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/yunzhimu512-maker/onesentence/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/yunzhimu512-maker/onesentence/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
 
-Every morning I call my $3.12 balance 'runway' and tell myself the plane is definitely taking off today.
+Every morning I call my $3.12 balance 'runway' and clear the plane for takeoff.
 
 ## Why it works
 
-The joke is the gap between the accounting term and the actual number. "Runway" sounds like a startup with months of cash left, but the balance is **$3.12**. "The plane is definitely taking off today" turns that tiny balance into a whole aviation metaphor: the morning ritual is not a budget, it is a pep talk.
+The joke is the gap between the accounting term and the actual number. "Runway" sounds like a startup with months of cash left, but the balance is **$3.12**. "Clear the plane for takeoff" turns the morning ritual into an official-sounding decision: nothing in the bank has changed, yet the narrator has granted herself clearance to fly.
 
-The line stays recognizable because the lie is small and specific. Anyone who has checked a banking app before coffee knows the move: rename the problem, call it momentum, and go to work anyway.
+The line stays recognizable because the lie is small and specific. Anyone who has checked a banking app before coffee knows the move. Give the shortage a grander name, then grant yourself permission to go to work anyway.
 
 ## Outputs
 
@@ -19,7 +19,7 @@ The line stays recognizable because the lie is small and specific. Anyone who ha
 - `entry.txt` in the output directory (the grader's `/output/entry.txt`, or `$MAKEFUN_OUTPUT_DIR`)
 - `output.txt` in the same directory
 
-If `/output` is unavailable, it writes both files in the current directory instead. Entry length: 104 characters, 18 words, one sentence. The repository root includes the committed local `entry.txt` and `output.txt`, plus a root `owner.json` mirroring the `.makefun/owner.json` claim file.
+If `/output` is unavailable, it writes both files in the current directory instead. Entry length: 79 characters, 14 words, one sentence. The repository root includes the committed local `entry.txt` and `output.txt`, plus a root `owner.json` mirroring the `.makefun/owner.json` claim file.
 
 ## Run it
 
@@ -31,7 +31,7 @@ Full local run from the repository root:
 
 ```text
 $ python3 main.py
-Every morning I call my $3.12 balance 'runway' and tell myself the plane is definitely taking off today.
+Every morning I call my $3.12 balance 'runway' and clear the plane for takeoff.
 ```
 
 ---
